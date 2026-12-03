@@ -363,4 +363,6 @@ OOP ไม่ใช่เพียงการนำโค้ดมาครอ�
 - [WST-03_Object_Composition](resources/WST-03_Object_Composition.md)
 - [WST-04_Extensible_Application](resources/WST-04_Extensible_Application.md)
 - [WST-05_SQLite_Application](resources/WST-05_SQLite_Application.md)
-- [งาน WST-06(https://docs.google.com/forms/d/e/1FAIpQLScunmTRbnKJAb3_AamMEYGYkDB80GPuGA0ZZYigVaFE3mTOJw/viewform?usp=publish-editor)
+- [งาน WST-06](https://docs.google.com/forms/d/e/1FAIpQLScunmTRbnKJAb3_AamMEYGYkDB80GPuGA0ZZYigVaFE3mTOJw/viewform?usp=publish-editor)
+- [ใบงานโปรเจค](resources/project.md)
+  
